@@ -4,13 +4,19 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "jolly-hill-5e05",
+	"name": "edge-short",
 	"main": "src/index.js",
 	"compatibility_date": "2026-12-08",
 	"observability": {
 		"enabled": true
 	},
-	"upload_source_maps": true
+	"upload_source_maps": true,
+	"kv_namespaces": [
+		{
+			"binding": "URL_CACHE",
+			"id": "9d5802b6124f439482fcf9d32001ec14"
+		}
+	]
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
